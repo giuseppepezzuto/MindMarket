@@ -1,0 +1,23 @@
+# Visual Studio
+.vs/
+*.suo
+*.vsidx
+DocumentLayout*.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Output generati dalla simulazione
+output/
+*.csv
+*.png
+
+# File ambiente
+.env
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
